@@ -1,0 +1,23 @@
+# Archivos de Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Entornos virtuales
+.env
+.venv/
+venv/
+
+# Credenciales
+.streamlit/secrets.toml
+
+# Datos experimentales
+data/
+resultados/
+*.xlsx
+*.xls
+*.csv
+
+# Archivos temporales
+*.tmp
+Thumbs.db

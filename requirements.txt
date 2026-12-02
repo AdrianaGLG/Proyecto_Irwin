@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+scipy
+statsmodels
+openpyxl
+scikit-learn
+scikit-image
+opencv-python-headless
+pillow
