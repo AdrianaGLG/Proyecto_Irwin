@@ -151,7 +151,10 @@ h1, h2, h3 {
 OPCIONES = (
     ["Inicio"]
     + [e["nombre"] for e in ETAPAS]
-    + ["Calculadora cardíaca"]
+    + [
+        "Calculadora cardíaca",
+        "Calculadora de pesos relativos"
+    ]
 )
 
 if "pagina" not in st.session_state:
@@ -276,7 +279,9 @@ if pagina == "Inicio":
 # 7. CALCULADORA CARDÍACA
 # ==========================================
 
-elif pagina == "Calculadora cardíaca":
+elif pagina == "Calculadora de pesos relativos":
+
+    st.switch_page("pages/02_Pesos_relativos.py")
 
     st.title("Calculadora cardíaca")
 

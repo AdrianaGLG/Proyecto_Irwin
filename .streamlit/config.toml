@@ -5,3 +5,7 @@ secondaryBackgroundColor = "#F7E4E7"
 textColor = "#253B43"
 font = "sans serif"
 base = "light"
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
