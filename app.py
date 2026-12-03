@@ -281,7 +281,14 @@ if pagina == "Inicio":
 
 elif pagina == "Calculadora de pesos relativos":
 
-    st.switch_page("pages/02_Pesos_relativos.py")
+    ruta_calculadora = BASE_DIR / "pages" / "02_Pesos_relativos.py"
+
+    if ruta_calculadora.is_file():
+        st.switch_page("pages/02_Pesos_relativos.py")
+    else:
+        st.warning("No se encontró el archivo de la calculadora de pesos relativos.")
+
+elif pagina == "Calculadora cardíaca":
 
     st.title("Calculadora cardíaca")
 
@@ -389,9 +396,13 @@ elif pagina == "Calculadora de pesos relativos":
 else:
 
     etapa = next(
-        e for e in ETAPAS
-        if e["nombre"] == pagina
+        (e for e in ETAPAS if e["nombre"] == pagina),
+        None
     )
+
+    if etapa is None:
+        st.warning("La sección seleccionada no está disponible.")
+        st.stop()
 
     encabezado(etapa)
 
